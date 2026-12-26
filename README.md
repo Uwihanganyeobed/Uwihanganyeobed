@@ -6,10 +6,17 @@
   <img src="https://user-images.githubusercontent.com/74038190/212707343-1bd49f71-ef57-43a8-9b2c-89b55440375b.gif" width="100%">
 </p>
 
-## 🌟 About Me  
-**I'm UWIHANGANYE Obed** - A passionate **Fullstack Developer, Designer, Moderator, and Student** at the **University Of Rwanda** based in the Bay Area. I'm interested in **development, moderation, and building thriving online communities.**  
-I work on **random projects** in my free time, especially on **Discord Bots, Web Apps, and UI/UX Design!**  
+## About Me
 
+I'm **UWIHANGANYE Obed**, a **Computer Science graduate, Full-Stack Developer, and IT Trainer** based in Kigali, Rwanda.
+
+I'm passionate about technology, software development, and solving real-world problems through practical digital solutions. I enjoy building modern web applications, exploring UI/UX design, and helping others develop their technical skills through teaching and training.
+
+I have hands-on experience with technologies such as **Next.js, React, JavaScript, Node.js, databases, and Docker**. I'm also expanding my knowledge in **Microsoft Azure, Cloud Infrastructure, Linux, Networking, DevOps, and Cybersecurity**.
+
+Beyond development, I enjoy experimenting with new technologies, working on personal projects, sharing knowledge, and continuously improving my skills.
+
+**My goal is to build reliable, secure, and scalable technology solutions while growing as a Cloud and Infrastructure Engineer.**
 ---
 
 ## 🎯 My Tech Stack  
